@@ -1,7 +1,7 @@
 {
   "name": "blend",
-  "version": "0.12.0",
-  "description": "Sören's workflow skills — working habits for every session, plus a project-setup checklist",
+  "version": "0.13.0",
+  "description": "Project-setup checklist — audits a repo for CI security, dependency updates, licenses and other basics, then adds what you pick",
   "author": {
     "name": "Sören Stöhrmann"
   },

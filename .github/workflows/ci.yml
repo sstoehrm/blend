@@ -18,7 +18,5 @@ jobs:
           persist-credentials: false
       - name: check skills
         run: sh tests/check-skills.sh
-      - name: install-grok-rules hook
-        run: sh tests/install-grok-rules.test.sh
       - name: shellcheck
         run: git ls-files -z -- '*.sh' | xargs -0 shellcheck
