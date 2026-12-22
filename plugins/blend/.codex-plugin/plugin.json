@@ -1,7 +1,7 @@
 {
   "name": "blend",
-  "version": "0.12.0",
-  "description": "Sören's workflow skills — working habits for every session, plus a project-setup checklist",
+  "version": "0.13.0",
+  "description": "Project-setup checklist — audits a repo for CI security, dependency updates, licenses and other basics, then adds what you pick",
   "author": {
     "name": "Sören Stöhrmann"
   },
@@ -9,11 +9,11 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Blend",
-    "shortDescription": "Working habits and project setup",
-    "longDescription": "Communication, verification, TDD, debugging and review habits loaded into every session, plus an opt-in checklist that audits a repo for CI security, dependency updates, licenses and other project basics.",
+    "shortDescription": "Project setup checklist",
+    "longDescription": "A checklist that audits a repo for CI security, dependency updates, licenses and other project basics, reports what is missing, then adds only what you pick.",
     "developerName": "Sören Stöhrmann",
     "category": "Developer Tools",
     "capabilities": ["Read", "Write"],
-    "defaultPrompt": ["Use Blend to guide this task."]
+    "defaultPrompt": ["Use Blend's project-setup skill to check what this repo is missing."]
   }
 }
